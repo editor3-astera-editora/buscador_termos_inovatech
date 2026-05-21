@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--cov=buscador --cov-report=term-missing --cov-fail-under=80 -v"
+
+[tool.coverage.run]
+omit = ["buscador/__main__.py"]

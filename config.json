@@ -1,0 +1,12 @@
+{
+  "termos": ["Brasil", "Brasileiro", "Brasileiros", "Nacional", "Nacionais", "IBGE", "SUS", "Ministério da saúde", "NBR", "NR", "Constiuição", "Projeto de lei", "Nosso país", "Lei", "Legislação", "Norma", "Regimento","Estadual","Municipal", "Tesouro Direto", "ABNT", "Anvisa"],
+  "pasta_entrada": "PDFs",
+  "pasta_feitos": "FEITOS",
+  "pasta_sem_palavra": "SEM_PALAVRA",
+  "pasta_marcados": "PDF_COM_COMENTARIO",
+  "palavra_inteira": true,
+  "contexto_chars": 80,
+  "sufixo_saida": "_arquivo_marcado",
+  "cor_destaque": [1.0, 1.0, 0.0],
+  "relatorio_txt": "relatorio.txt"
+}

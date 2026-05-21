@@ -1,0 +1,28 @@
+# Ambientes virtuais
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Cobertura / pytest
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Saídas geradas em runtime
+FEITOS/
+SEM_PALAVRA/
+PDF_COM_COMENTARIO/
+relatorio.txt
+
+# PDFs de entrada (arquivos grandes — não versionar)
+PDFs/
+
+*.PDF 
+*.txt
+
+/__pycache__
